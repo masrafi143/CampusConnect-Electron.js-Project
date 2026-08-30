@@ -1,0 +1,508 @@
+/* =========================================================
+   Basic styles
+   ========================================================= */
+
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #d3e4fe;
+  padding: 20px;
+}
+
+.app {
+  max-width: 900px;
+  margin: auto;
+}
+
+
+/* =========================================================
+   Toolbar
+   ========================================================= */
+
+.toolbar {
+  background-color: #f0fdf4;
+  color: white;
+
+  padding: 20px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  margin-bottom: 25px;
+  border-radius: 20px;
+}
+
+.logo{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+.logo img{
+  height: 80px;
+  width: 200px;
+}
+
+.toolbar h1 {
+  font-size: 24px;
+  color: #1c4796;
+}
+.toolbar h1 span{
+  color: #37ab49;
+}
+
+
+.toolbar-buttons {
+  display: flex;
+  gap: 8px;
+}
+
+.active-path{
+  background-color: #37ab49 !important;
+}
+
+
+button {
+  border: none;
+
+  padding: 10px 15px;
+
+  cursor: pointer;
+
+  background-color: #1c4796;
+
+  color: white;
+
+  border-radius: 5px;
+}
+
+
+button:hover {
+  background-color: #4b78bb;
+}
+
+
+/* =========================================================
+   Page header
+   ========================================================= */
+
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+
+.page-header h2 {
+  margin-bottom: 5px;
+}
+
+/* =========================================================
+   Clickable profile
+   ========================================================= */
+
+.clickable-profile {
+  cursor: pointer;
+}
+
+
+.clickable-profile:hover {
+  opacity: 0.7;
+}
+
+
+/* =========================================================
+   Profile
+   ========================================================= */
+
+.profile-container {
+  background-color: white;
+
+  padding: 30px;
+
+  text-align: center;
+
+  border-radius: 8px;
+
+  margin-bottom: 30px;
+
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+
+.large-profile-image {
+  width: 120px;
+
+  height: 120px;
+
+  border-radius: 50%;
+
+  object-fit: cover;
+
+  margin-bottom: 15px;
+}
+
+
+.profile-container h2 {
+  margin-bottom: 15px;
+}
+
+
+.profile-container p {
+  margin-bottom: 8px;
+
+  color: #555;
+}
+
+
+/* =========================================================
+   Post card
+   ========================================================= */
+
+.post-card {
+  background-color: white;
+
+  padding: 20px;
+
+  margin-bottom: 20px;
+
+  border-radius: 8px;
+
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+/* =========================================================
+   Post top section
+   ========================================================= */
+
+.post-top {
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: flex-start;
+}
+
+
+/* =========================================================
+   Three dot menu
+   ========================================================= */
+
+.post-menu {
+  position: relative;
+}
+
+
+.menu-button {
+  background-color: transparent;
+
+  color: #333;
+
+  font-size: 24px;
+
+  padding: 2px 8px;
+
+  line-height: 1;
+
+  border-radius: 50%;
+}
+
+
+.menu-button:hover {
+  background-color: #e5e7eb;
+
+  color: #111;
+}
+
+
+/* =========================================================
+   Edit / Delete menu
+   ========================================================= */
+
+.post-menu-options {
+  position: absolute;
+
+  right: 0;
+
+  top: 35px;
+
+  width: 100px;
+
+  background-color: white;
+
+  border: 1px solid #ddd;
+
+  border-radius: 5px;
+
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+
+  z-index: 10;
+}
+
+
+.post-menu-options button {
+  display: block;
+
+  width: 100%;
+
+  background-color: white;
+
+  color: #333;
+
+  text-align: left;
+
+  border-radius: 0;
+}
+
+
+.post-menu-options button:hover {
+  background-color: #f3f4f6;
+}
+
+
+/* =========================================================
+   Hidden
+   ========================================================= */
+
+.hidden {
+  display: none;
+}
+
+/* User section */
+
+.post-user {
+  display: flex;
+
+  align-items: center;
+
+  gap: 10px;
+
+  margin-bottom: 15px;
+}
+
+
+.profile-image {
+  width: 45px;
+
+  height: 45px;
+
+  border-radius: 50%;
+}
+
+
+.post-user h3 {
+  margin-bottom: 3px;
+}
+
+
+.post-user p {
+  font-size: 12px;
+
+  color: #666;
+}
+
+
+/* Post type */
+
+.post-type {
+  display: inline-block;
+
+  background-color: #f9c1d6;
+  color: #e42d31;
+
+  padding: 5px 10px;
+
+  border-radius: 5px;
+
+  font-size: 12px;
+  font-weight: bold;
+
+  margin-bottom: 10px;
+}
+
+
+/* Post content */
+
+.post-content {
+  margin-bottom: 15px;
+
+  line-height: 1.5;
+}
+
+
+/* Post image */
+
+.post-image {
+  width: 100%;
+
+  max-height: 400px;
+
+  object-fit: cover;
+
+  margin-bottom: 15px;
+
+  border-radius: 5px;
+}
+
+
+/* Post actions */
+
+.post-actions {
+  display: flex;
+
+  gap: 10px;
+
+  border-top: 1px solid #ddd;
+
+  padding-top: 12px;
+}
+
+
+/* =========================================================
+   Comments
+   ========================================================= */
+
+.comment-section {
+  margin-top: 15px;
+
+  border-top: 1px solid #ddd;
+
+  padding-top: 15px;
+}
+
+
+.comment-section input {
+  width: 75%;
+
+  padding: 10px;
+
+  border: 1px solid #ccc;
+
+  border-radius: 5px;
+}
+
+
+.comments-list {
+  margin-top: 15px;
+}
+
+
+.comments-list p {
+  background-color: #f3f4f6;
+
+  padding: 8px;
+
+  margin-bottom: 5px;
+
+  border-radius: 5px;
+}
+
+
+/* =========================================================
+   Forms
+   ========================================================= */
+
+.form-container {
+  background-color: white;
+
+  padding: 25px;
+
+  border-radius: 8px;
+}
+
+
+.form-container h2 {
+  margin-bottom: 20px;
+}
+
+
+.form-container label {
+  display: block;
+
+  margin-top: 15px;
+
+  margin-bottom: 5px;
+
+  font-weight: bold;
+}
+
+
+.form-container input,
+.form-container textarea{
+  width: 95%;
+
+  padding: 10px;
+
+  border: 1px solid #ccc;
+
+  border-radius: 5px;
+}
+.form-container select {
+  width: 25%;
+
+  padding: 10px;
+
+  border: 1px solid #ccc;
+
+  border-radius: 5px;
+}
+
+
+.form-container textarea {
+  height: 150px;
+  resize: vertical;
+}
+
+
+.form-container #postBtn {
+  margin-top: 20px;
+  padding: 15px 50px;
+}
+
+
+/* =========================================================
+   Scholarship / Job cards
+   ========================================================= */
+
+.info-card {
+  background-color: white;
+
+  padding: 20px;
+
+  margin-bottom: 15px;
+
+  border-radius: 8px;
+
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+
+.info-card h2 {
+  margin-bottom: 15px;
+}
+
+
+.info-card p {
+  margin-bottom: 10px;
+
+  line-height: 1.5;
+}
+
+
+/* =========================================================
+   Utility
+   ========================================================= */
+
+.hidden {
+  display: none;
+}
+
+
+.empty-message {
+  text-align: center;
+
+  padding: 40px;
+
+  color: #666;
+}

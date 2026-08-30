@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <title>Create Post - CampusConnect</title>
+
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Chewy&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <div class="app">
+      <!-- =====================================================
+         Toolbar
+         ===================================================== -->
+
+      <div class="toolbar">
+        <div class="logo">
+          <img src="CampusConnectLogo.png" alt="" />
+        </div>
+
+        <button id="backBtn">Back to Feed</button>
+      </div>
+
+      <!-- =====================================================
+         Create Post Form
+      ===================================================== -->
+
+      <div class="form-container">
+        <h2 id="formTitle">Create a New Post</h2>
+
+        <label> Post Content </label>
+
+        <textarea id="contentInput" placeholder="Write your post..."></textarea>
+
+        <label> Image URL </label>
+
+        <input
+          type="text"
+          id="imageInput"
+          placeholder="https://example.com/image.jpg"
+        />
+
+        <label> Post Type </label>
+
+        <select id="postTypeInput">
+          <option value="Announcement">Announcement</option>
+
+          <option value="Notice">Notice</option>
+
+          <option value="Event">Event</option>
+
+          <option value="Workshop">Workshop</option>
+
+          <option value="Seminar">Seminar</option>
+
+          <option value="Achievement">Achievement</option>
+
+          <option value="General">General</option>
+        </select>
+        <br>
+
+        <button id="postBtn">Post</button>
+
+        <p id="status"></p>
+      </div>
+    </div>
+
+    <script src="createpost.js"></script>
+  </body>
+</html>

@@ -1,0 +1,29 @@
+[
+  {
+    "id": "1",
+    "title": "DIU Merit Scholarship",
+    "provider": "Daffodil International University",
+    "description": "Scholarship for students with excellent academic performance.",
+    "deadline": "30 September 2026",
+    "amount": "50% Tuition Fee Waiver",
+    "eligibility": "Students with excellent academic results."
+  },
+  {
+    "id": "2",
+    "title": "ICT Scholarship",
+    "provider": "ICT Division",
+    "description": "Financial support for students studying technology-related subjects.",
+    "deadline": "15 October 2026",
+    "amount": "BDT 50,000",
+    "eligibility": "Students studying Computer Science, Software Engineering or related subjects."
+  },
+  {
+    "id": "3",
+    "title": "Need Based Scholarship",
+    "provider": "CampusConnect Foundation",
+    "description": "Scholarship for students who need financial assistance.",
+    "deadline": "10 November 2026",
+    "amount": "BDT 30,000",
+    "eligibility": "Students with demonstrated financial need."
+  }
+]

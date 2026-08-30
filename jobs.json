@@ -1,0 +1,38 @@
+[
+  {
+    "id": "1",
+    "title": "Junior Web Developer",
+    "company": "TechSoft Ltd.",
+    "type": "Job",
+    "location": "Dhaka",
+    "description": "Looking for a junior developer with basic knowledge of JavaScript, React and Node.js.",
+    "deadline": "25 September 2026"
+  },
+  {
+    "id": "2",
+    "title": "Frontend Developer Intern",
+    "company": "Digital Solutions",
+    "type": "Internship",
+    "location": "Remote",
+    "description": "Three-month internship opportunity for students interested in frontend development.",
+    "deadline": "5 October 2026"
+  },
+  {
+    "id": "3",
+    "title": "Software Engineering Intern",
+    "company": "ABC Software",
+    "type": "Internship",
+    "location": "Dhaka",
+    "description": "Internship opportunity for Software Engineering and Computer Science students.",
+    "deadline": "20 October 2026"
+  },
+  {
+    "id": "4",
+    "title": "Backend Developer",
+    "company": "NextGen Technologies",
+    "type": "Job",
+    "location": "Hybrid",
+    "description": "Entry-level backend developer position requiring Node.js and MongoDB knowledge.",
+    "deadline": "15 November 2026"
+  }
+]
